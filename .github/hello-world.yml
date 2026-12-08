@@ -1,9 +1,11 @@
-name: Hello World
-on: push
+name: Show Contexts
+on: push 
 jobs:
-  hello-world-job:
-    name: Hello World Job
+  contexts:
     runs-on: ubuntu-latest
     steps:
-      - name: echo text 
-        run: echo "Hello, World!"
+      - name: Dump job context
+        env:
+          GITHUB_CONTEXT: ${{ toJson(github) }}
+        run: echo "$GITHUB_CONTEXT"
+

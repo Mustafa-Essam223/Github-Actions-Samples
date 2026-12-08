@@ -5,5 +5,5 @@ jobs:
     name: Hello World Job
     runs-on: ubuntu-latest
     steps:
-      - name: Echo text 
+      - name: echo text 
         run: echo "Hello, World!"

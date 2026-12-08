@@ -1,5 +1,6 @@
 name: Sequential Jobs
-on: push
+on: 
+  workflow_dispatch:
 jobs:
     Build-Job:
         name: Build-Job
